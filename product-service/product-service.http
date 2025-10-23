@@ -1,0 +1,7 @@
+@product_service_HostAddress = http://localhost:5094
+
+GET {{product_service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{product_service_HostAddress}}/products

@@ -1,0 +1,11 @@
+@auth_service_HostAddress = http://localhost:5149
+
+GET {{auth_service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+POST {{auth_service_HostAddress}}/register
+Content-Type: application/json
+{"username":"alice","password":"P@ssw0rd"}
+
+
